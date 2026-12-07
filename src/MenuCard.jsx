@@ -5,7 +5,6 @@ export default function MenuCard({ dish }) {
             <h3>{tittel}</h3>
             <p>{pris}</p>
             <p>{ingredienser}</p>
-            <p>{kategori}</p>
         </div>
     );
 }
