@@ -7,7 +7,11 @@ export default function Menu({ dishes }) {
         <div className="menu">
             {categories.map((categori) => (
                 <section key={categori}>
-                    <h2>{categori}</h2>
+                    <div className="divider">
+                        <span className="line"></span>
+                        <h2><span>{categori}</span></h2>
+                        <span className="line"></span>
+                    </div>
                     <div className="grid">
                         {dishes
                             .filter((dish) => dish.kategori === categori)

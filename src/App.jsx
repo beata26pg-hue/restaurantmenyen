@@ -74,7 +74,27 @@ function App() {
       kategori: "Hovedrett",
     },
   ];
-  return <Menu dishes={menuData} />;
+  return (
+    <>
+      <div className="divider">
+        <span className="line line-small"></span>
+        <span className="divider-text label-uppercase">Italiensk restaurant</span>
+        <span className="line line-small"></span>
+      </div>
+      <h1>La Ristorante </h1>
+      <p className='undertitle label-uppercase'>En smak av Italia</p>
+      <p className='flag'><span></span><span></span><span></span></p>
+      <div className="divider">
+        <span className="divider-text text-lagre">Vår meny</span>
+      </div>
+      <Menu dishes={menuData} />
+      <div className="divider">
+        <span className="line"></span>
+        <span className="divider-text text-small">Buon appetito!</span>
+        <span className="line"></span>
+      </div>
+    </>
+  );
 
 }
 
